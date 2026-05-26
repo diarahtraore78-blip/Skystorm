@@ -13,7 +13,7 @@
                             <textarea name="content" style  = "width: 100%"></textarea><br>
                             <button type="submit"> Envoyer</button>
                         </form>
-                    </div>
+                    </div>0
                 </div>
             </div>
         </div>
